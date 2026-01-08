@@ -31,3 +31,6 @@ function chia(){ //chia
     }
     result.innerHTML = A/B; //in ra kết quả
 }
+
+
+
